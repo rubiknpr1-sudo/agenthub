@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-gray-950 text-gray-100; }
+
+/* Стили для контента логов */
+.log-content a.log-link {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-all;
+}
+.log-content a.log-link:hover {
+  color: #bfdbfe;
+}
+.log-content img.log-image {
+  max-width: 300px;
+  max-height: 200px;
+  border-radius: 12px;
+  margin-top: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.log-content b, .log-content strong {
+  font-weight: 600;
+}
+.log-content i, .log-content em {
+  font-style: italic;
+}
+.log-content code {
+  background: rgba(255,255,255,0.08);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.85em;
+  font-family: ui-monospace, monospace;
+}
+.log-content pre {
+  background: rgba(255,255,255,0.06);
+  padding: 10px 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 6px 0;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85em;
+}
